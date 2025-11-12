@@ -1,5 +1,4 @@
 // index.js
-//hhhhhhhh
 Page({
   data: {
     showTip: false,
